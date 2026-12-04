@@ -1,0 +1,12 @@
+{
+  "name": "trading-risk-engine",
+  "version": "1.0.0",
+  "description": "Account rules engine and statistical fill auditor for evaluated trading accounts.",
+  "type": "module",
+  "license": "MIT",
+  "engines": { "node": ">=22.6" },
+  "scripts": {
+    "test": "node --experimental-strip-types --no-warnings --test test/*.test.ts",
+    "demo": "node --experimental-strip-types --no-warnings examples/demo.ts"
+  }
+}
